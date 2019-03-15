@@ -14,3 +14,24 @@ In our project, we want to design a website that allows users to see weekly sche
 ***
 ## Domain Analysis
 With this website, both users (for example students) and administrator can access and see weekly schedule of the classes.There is no need to log in for users but admin needs to log in to change the schedule of the classes.users can see the weekly schedule of the classes they want to find.Also, if users want to find the class they are looking for with time and date, they will be able to see empty classes listed by system.
+
+***
+## UML Use Case Diagram
+
+
+
+
+
+
+
+
+***
+## Key Use Cases
+   # For Admin
+      * User logs in
+      * Edit Classes weekly schedule
+      * View schedule of all classes
+  
+   # For Normal User
+      * View weekly schedule of classes
+      * View empty classes by entering date and time.
