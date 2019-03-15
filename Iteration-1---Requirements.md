@@ -28,7 +28,7 @@ With this website, both users (for example students) and administrator can acces
 ***
 ## Key Use Cases
    ###  For Admin
-      * User logs in
+      * Logs in
       * Edit Classes weekly schedule
       * View schedule of all classes
   
