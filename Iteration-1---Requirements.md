@@ -31,3 +31,7 @@ With this website, both users (for example students) and administrator can acces
    ###  For Normal User
       * View weekly schedule of classes
       * View empty classes by entering date and time.
+
+***
+## UI Sketches
+![IMG-20190315-WA0009](https://user-images.githubusercontent.com/48567842/54456857-e8d9ae00-4770-11e9-9ae0-9bfbfce12c42.jpg)
