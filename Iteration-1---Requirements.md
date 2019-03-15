@@ -27,11 +27,11 @@ With this website, both users (for example students) and administrator can acces
 
 ***
 ## Key Use Cases
-   # For Admin
+   ###  For Admin
       * User logs in
       * Edit Classes weekly schedule
       * View schedule of all classes
   
-   # For Normal User
+   ###  For Normal User
       * View weekly schedule of classes
       * View empty classes by entering date and time.
