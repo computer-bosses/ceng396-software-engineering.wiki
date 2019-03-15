@@ -45,4 +45,4 @@ With this website, both users (for example students) and administrator can acces
  ### Frontend
     * Visual Studio
  ### Database
-    *MSSQL
+    * MSSQL
