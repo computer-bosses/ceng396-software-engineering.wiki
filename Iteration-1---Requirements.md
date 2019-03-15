@@ -39,6 +39,10 @@ With this website, both users (for example students) and administrator can acces
 ***
 ## Architecture
  ### Backend
-    ***** HTML
-    ***** CSS
-    *****.NET
+    * HTML
+    * CSS
+    *.NET
+ ### Frontend
+    * Visual Studio
+ ### Database
+    *MSSQL
