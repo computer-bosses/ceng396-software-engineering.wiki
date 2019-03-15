@@ -9,7 +9,7 @@ Doğa Üçüncü      -  201411063
 
 ## Vision Statement
 
-In our project, we want to design a system that allows users to see weekly schedule of a classes. Thus, users can see the weekly schedule of the classes they want to find.
+In our project, we want to design a system that allows users to see weekly schedule of a classes. Thus, users can see the weekly schedule of the classes they want to find.If users can enter time and date, system will automatically list empty classes. 
 
 ***
 ## Domain Analysis
