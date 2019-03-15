@@ -21,7 +21,7 @@ With this website, both users (for example students) and administrator can acces
 
 
 
-
+![](Use Case Diagram.jpg)
 
 
 
