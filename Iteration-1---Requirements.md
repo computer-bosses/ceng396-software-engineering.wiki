@@ -9,7 +9,7 @@ Doğa Üçüncü      -  201411063
 
 ## Vision Statement
 
-In our project, we want to design a website that allows users to see weekly schedule of a classes. Thus, users can see the weekly schedule of the class they want to find by selecting the class.If users can enter time and date, system will automatically list empty classes. 
+In our project, we want to design a website that allows users to see weekly schedule of a classes. Thus, users can see the weekly schedule of the class they want to find by selecting the class.If users enter time and date, system will automatically list empty classes. 
 
 ***
 ## Domain Analysis
