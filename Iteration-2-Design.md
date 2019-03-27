@@ -1,4 +1,4 @@
-![](file:///Users/doga/Desktop/uisketches.jpg)# Vision Statement:
+# Vision Statement:
 
 In our project, we want to design a website that allows users to see weekly schedule of a classes. Thus, users can see the weekly schedule of the class they want to find by selecting the class.If users enter time and date, system will automatically list empty classes.
 
@@ -7,7 +7,8 @@ In our project, we want to design a website that allows users to see weekly sche
 With this website, both users (for example students) and administrator can access and see weekly schedule of the classes.There is no need to log in for users but admin needs to log in to change the schedule of the classes.users can see the weekly schedule of the classes they want to find.Also, if users want to find the class they are looking for with time and date, they will be able to see empty classes listed by system.
 
 # UI Sketches:
-![UI Sketches](file:///Users/doga/Desktop/uisketches.jpg)
+![uisketches](https://user-images.githubusercontent.com/48567869/55073989-29ee8e00-50a0-11e9-91c0-6e46049fba11.jpg)
+
 
 # Key Use Cases:
 ## For Admin
