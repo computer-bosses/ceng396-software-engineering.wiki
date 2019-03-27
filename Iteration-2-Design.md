@@ -21,7 +21,7 @@ With this website, both users (for example students) and administrator can acces
   * View weekly schedule of classes
   * View empty classes by entering date and time.
 
-# UML Diagram:
+# UML Class Diagram:
 Below is the initial UML diagram of the backend of our web site.
 
 # Architecture:
