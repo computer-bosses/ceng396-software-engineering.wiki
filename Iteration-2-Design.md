@@ -23,6 +23,8 @@ With this website, both users (for example students) and administrator can acces
 
 # UML Class Diagram:
 Below is the initial UML diagram of the backend of our web site.
+![UML CENG___396](https://user-images.githubusercontent.com/48567869/55099312-8a95bf00-50d0-11e9-8f75-6a29167a5781.jpg)
+
 
 # Architecture:
 ## Backend
