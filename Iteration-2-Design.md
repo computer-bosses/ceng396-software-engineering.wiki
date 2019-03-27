@@ -30,7 +30,7 @@ Below is the initial UML diagram of the backend of our web site.
 ## Backend
 * HTML
 * CSS
-*ASP.NET
+* ASP.NET
 
 ## Frontend
 * Visual Studio
