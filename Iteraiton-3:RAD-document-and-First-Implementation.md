@@ -11,7 +11,9 @@ Our project will be website that allows users to see the weekly schule of classe
 
 ***
  ## Definitions, Acronyms, and Abbreviations
-   * Login
-       Admin will use this to edit classes
-   * 
+    * Main page : It will include login button and select class button
+    
+    * Login : Admin will use this to edit classes
+   
+  
    
