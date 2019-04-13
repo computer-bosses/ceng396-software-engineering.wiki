@@ -11,13 +11,13 @@ Our project will be website that allows users to see the weekly schule of classe
 
 ***
  ## Definitions, Acronyms, and Abbreviations
-       *** ** Main page 
+       * Main Page 
           It will include login button and select class button
     
-       * Login
-          Admin will use this to edit classes
+       *  Login
+           Admin will use this to edit classes
 
-       *  Class Info
+       *  Class Select
            Users will be able to see the weekly schedule of classes
    
   
