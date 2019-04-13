@@ -1,2 +1,10 @@
 # 1.Introduction
- ## I. Purpose of The System
+ ## Purpose of The System
+
+***
+
+Our system will mostly be used by students and students can learn the weekly schule of classes by selecting class or entering day and hour.
+
+***
+ ## Scope of The System
+Our project will be website that allows users to see the weekly schule of classes.There will be login for admin but for users no login required.
