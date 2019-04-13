@@ -11,7 +11,7 @@ Our project will be website that allows users to see the weekly schule of classe
 
 ***
  ## Definitions, Acronyms, and Abbreviations
-       * Main page 
+       *** ** Main page 
           It will include login button and select class button
     
        * Login
