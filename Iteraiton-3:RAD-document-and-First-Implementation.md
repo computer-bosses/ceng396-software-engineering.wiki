@@ -8,3 +8,7 @@ Our system will mostly be used by students and students can learn the weekly sch
 ***
  ## Scope of The System
 Our project will be website that allows users to see the weekly schule of classes.There will be login button to edit classes for admin but for users login is not required.
+
+***
+ ## Definitions, Acronyms, and Abbreviations
+   
