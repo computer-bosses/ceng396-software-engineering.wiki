@@ -23,7 +23,7 @@ Our project will be website that allows users to see the weekly schule of classe
    # Overview
 * This site will show you which class or empty class you are looking for.
 * Admin can change information of classes.
-* You can search for day and hours for empty classes.
+* You can search day and hours for empty classes.
 
 # Current System
 * We will put the complete version of website as soon as our project is finished.
@@ -31,16 +31,16 @@ Our project will be website that allows users to see the weekly schule of classe
 # Proposed System
 ## Functional Requirements
 * This application can work on PC.
-* Every user can search classes for see classes' schedule.
-* Every user can search day and hour for find empt classes at that time.
-* Admin can login for change some information of classes.
+* Every user can search classes to see classes' schedule.
+* Every user can search day and hour to find empt classes at that time.
+* Admin can login to change some information of classes.
 * Admin can change day and hour for empty classes and organize the classes.
 
 ## Non Functional Requirements
 
 ### Usability
 
-* Users can make a choice between different classes for see schedule, and make choice between days and hours for see empty classes.
+* Users can make a choice between different classes to see schedule, and make choice between days and hours to see empty classes.
 
 ### Reliability
 
