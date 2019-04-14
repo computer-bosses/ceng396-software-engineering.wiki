@@ -20,6 +20,52 @@ Our project will be website that allows users to see the weekly schule of classe
 *  Class Select
      * Users will be able to see the weekly schedule of classes
 
-   
+   # Overview
+* This site will show you which class or empty class you are looking for.
+* Admin can change information of classes.
+* You can search for day and hours for empty classes.
+
+# Current System
+* We will put the complete version of website as soon as our project is finished.
+
+# Proposed System
+## Functional Requirements
+* This application can work on PC.
+* Every user can search classes for see classes' schedule.
+* Every user can search day and hour for find empt classes at that time.
+* Admin can login for change some information of classes.
+* Admin can change day and hour for empty classes and organize the classes.
+
+## Non Functional Requirements
+
+### Usability
+
+* Users can make a choice between different classes for see schedule, and make choice between days and hours for see empty classes.
+
+### Reliability
+
+* To check if the program is running on PC, we will test it with various users and programmers.
+
+## System Models
+
+### Scenarios
+ To Find A Class' Schedule
+ *  Choose a class
+ 
+ To Find Empty Classes
+* Choose day.
+* After that choose hour.
+
+ For Admin
+* Admin login.
+* Then admin can change classes' schedule.
+
+
+
+
+ 
+
+
+
  
    
