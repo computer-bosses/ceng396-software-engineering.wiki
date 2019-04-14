@@ -60,6 +60,17 @@ Our project will be website that allows users to see the weekly schule of classe
 * Admin login.
 * Then admin can change classes' schedule.
 
+![Use Case Diagram](https://user-images.githubusercontent.com/48567842/54455942-fccfe080-476d-11e9-8276-818b38594825.jpg)
+
+
+### Object Model
+
+![UML CENG___396](https://user-images.githubusercontent.com/48567869/55099312-8a95bf00-50d0-11e9-8f75-6a29167a5781.jpg)
+
+# Glossary
+* admin - Admin can change information
+* class diagram - UML notation representing the structure of the system in terms of objects, classes, attributes, operations, and associations. Class diagrams are used to represent object models during development.
+* user - user can see class schedule and empty classes. But can't change anything.
 
 
 
