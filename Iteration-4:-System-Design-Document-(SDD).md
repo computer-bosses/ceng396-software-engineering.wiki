@@ -4,7 +4,7 @@ The purpose of this document is to describe and visualize the design and archite
 
 ## Design goals
 * This website will show you the course schedule of your chosen classes.
-* This website will show you empty classes at your chosen day and hour.
+* This website will show you empty classes the chosen day and hour.
 
 ## Definitions, acronyms, and abbreviations
 * Log in
