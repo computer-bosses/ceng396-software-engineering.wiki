@@ -10,7 +10,7 @@ The purpose of this document is to describe and visualize the design and archite
 * Log in
 Admin can Log in for change the schedule of classes.
 * Main Page
-People can log in for admin, they can find schedule for classes and find empt classes from there.
+Log in for admin, users can find schedule for classes and find empt classes from there.
 * Guest
 People can show schedule of classes and they can find empty classes at specific time.
 
